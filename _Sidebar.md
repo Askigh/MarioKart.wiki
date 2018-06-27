@@ -1,3 +1,7 @@
 **Welcome !**
 
-* [Home]()
+* [Home](https://github.com/Askigh/MarioKart/wiki)
+
+**Features**
+
+* [Change the circuit]()
