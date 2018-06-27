@@ -4,4 +4,4 @@
 
 **Features**
 
-* [Change the circuit]()
+* [Change the circuit](https://github.com/Askigh/MarioKart/wiki/Adding-your-own-maps)
